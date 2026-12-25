@@ -1,0 +1,10 @@
+[
+  {"room_id": "A-101", "block": "A", "floor": 1, "capacity": 60, "department": "Computer Science", "facility_manager": "Block A Facilities Desk"},
+  {"room_id": "A-102", "block": "A", "floor": 1, "capacity": 60, "department": "Computer Science", "facility_manager": "Block A Facilities Desk"},
+  {"room_id": "B-204", "block": "B", "floor": 2, "capacity": 80, "department": "Electronics", "facility_manager": "Block B Facilities Desk"},
+  {"room_id": "B-210", "block": "B", "floor": 2, "capacity": 50, "department": "Electronics", "facility_manager": "Block B Facilities Desk"},
+  {"room_id": "C-305", "block": "C", "floor": 3, "capacity": 120, "department": "Management", "facility_manager": "Block C Facilities Desk"},
+  {"room_id": "LAB-1", "block": "A", "floor": 0, "capacity": 40, "department": "Systems Lab", "facility_manager": "Lab Technician Office"},
+  {"room_id": "LAB-2", "block": "A", "floor": 0, "capacity": 40, "department": "Networks Lab", "facility_manager": "Lab Technician Office"},
+  {"room_id": "LIB-RR1", "block": "Library", "floor": 1, "capacity": 70, "department": "Library", "facility_manager": "Library Operations"}
+]

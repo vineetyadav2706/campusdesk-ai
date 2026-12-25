@@ -1,0 +1,7 @@
+[
+  {"ticket_id": "T-1001", "room_id": "B-204", "category": "electrical", "summary": "Tube lights flickering", "status": "open"},
+  {"ticket_id": "T-1002", "room_id": "LAB-1", "category": "network_it", "summary": "Network port dead on bench 4", "status": "open"},
+  {"ticket_id": "T-1003", "room_id": "A-102", "category": "hvac_ventilation", "summary": "AC remote missing", "status": "open"},
+  {"ticket_id": "T-1004", "room_id": "C-305", "category": "furniture_equipment", "summary": "Projector lamp dim", "status": "open"},
+  {"ticket_id": "T-0990", "room_id": "A-101", "category": "cleanliness", "summary": "Floor cleaned", "status": "closed"}
+]

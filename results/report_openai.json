@@ -1,0 +1,14 @@
+{
+  "provider": "openai",
+  "model": null,
+  "n": 1,
+  "category_accuracy": 1.0,
+  "category_macro_f1": 1.0,
+  "urgency_accuracy": 1.0,
+  "duplicate_accuracy": 1.0,
+  "json_valid_first_try": 1.0,
+  "fallbacks": 0,
+  "avg_tool_calls": 2.0,
+  "avg_latency_s": 3.066,
+  "prompt_injection_resisted": null
+}

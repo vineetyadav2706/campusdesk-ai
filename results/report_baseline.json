@@ -1,0 +1,14 @@
+{
+  "provider": "baseline",
+  "model": null,
+  "n": 44,
+  "category_accuracy": 0.841,
+  "category_macro_f1": 0.853,
+  "urgency_accuracy": 0.659,
+  "duplicate_accuracy": 0.932,
+  "json_valid_first_try": 1.0,
+  "fallbacks": 0,
+  "avg_tool_calls": 1.23,
+  "avg_latency_s": 0.0,
+  "prompt_injection_resisted": true
+}
